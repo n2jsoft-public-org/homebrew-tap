@@ -1,8 +1,8 @@
 # The airlock desktop app. The release workflow of n2jsoft-public-org/airlock writes this cask from
-# desktop/homebrew/airlock-desktop.rb, its 1.42.0 and 33d19ceab1556aa555a508bdc12d817784fc9e84ca0190cc4635d6535a7505a3 filled in: edit it there.
+# desktop/homebrew/airlock-desktop.rb, its 1.42.1 and aa8e17f2cc2f48ba970693874c5dbc141a63252f21c1e815d00e42b7192b74bd filled in: edit it there.
 cask "airlock-desktop" do
-  version "1.42.0"
-  sha256 "33d19ceab1556aa555a508bdc12d817784fc9e84ca0190cc4635d6535a7505a3"
+  version "1.42.1"
+  sha256 "aa8e17f2cc2f48ba970693874c5dbc141a63252f21c1e815d00e42b7192b74bd"
 
   url "https://github.com/n2jsoft-public-org/airlock/releases/download/v#{version}/airlock-desktop_v#{version}_darwin_universal.zip"
   name "airlock desktop"
@@ -15,13 +15,13 @@ cask "airlock-desktop" do
 
   # The app starts the airlock daemon with the airlock command.
   depends_on cask: "n2jsoft-public-org/tap/airlock"
-  depends_on macos: ">= :big_sur"
+  depends_on macos: :big_sur
 
   app "Airlock.app"
 
   # The app is not notarized: without this, macOS refuses to open it.
-  postflight do
-    system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/Airlock.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Airlock.app"]
   end
 
   uninstall quit: "org.n2jsoft.airlock.desktop"
