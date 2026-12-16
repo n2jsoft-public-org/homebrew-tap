@@ -1,8 +1,8 @@
 # The airlock desktop app. The release workflow of n2jsoft-public-org/airlock writes this cask from
-# desktop/homebrew/airlock-desktop.rb, its 1.43.8 and 80baf561f15f801049216f88af767279f88dbc053007c7a9335a368745504643 filled in: edit it there.
+# desktop/homebrew/airlock-desktop.rb, its 1.43.9 and a12073dd38b8ea212b1c4f3988330d928646b5a4502f828c7aebfcb35b5d172f filled in: edit it there.
 cask "airlock-desktop" do
-  version "1.43.8"
-  sha256 "80baf561f15f801049216f88af767279f88dbc053007c7a9335a368745504643"
+  version "1.43.9"
+  sha256 "a12073dd38b8ea212b1c4f3988330d928646b5a4502f828c7aebfcb35b5d172f"
 
   url "https://github.com/n2jsoft-public-org/airlock/releases/download/v#{version}/airlock-desktop_v#{version}_darwin_universal.zip"
   name "airlock desktop"
