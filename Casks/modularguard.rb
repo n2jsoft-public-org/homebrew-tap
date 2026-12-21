@@ -1,23 +1,23 @@
 cask "modularguard" do
-  version "0.0.23"
+  version "0.0.25"
 
   on_macos do
     on_arm do
-      sha256 "7b30e16f3060a16b88b113026fd5b3f65d12e61363fb9b40b102e1e6c7040e2d"
+      sha256 "9be453f4e871de1b5683ac95464a3f2a28fad39102ecb5c13a800b550dd031d8"
       url "https://github.com/n2jsoft-public-org/ModularGuard/releases/download/v#{version}/modularguard-osx-arm64.tar.gz"
     end
     on_intel do
-      sha256 "929ff3a95c57ffcb720ab4730ffbd40f9e1a2139ddd24db9806ab3a5478e3b04"
+      sha256 "1c59554ace7d57f0702fa14b7c735317fdfc9bc06d8964fecc253532f577a4ac"
       url "https://github.com/n2jsoft-public-org/ModularGuard/releases/download/v#{version}/modularguard-osx-x64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "4ac65b422ace81567c8b4f5145df40d7a79700fe7ed7a319d25899a116da91d8"
+      sha256 "a47c3df769474fcf093463329e547b827156457a8dea986bb13fd60ba080117f"
       url "https://github.com/n2jsoft-public-org/ModularGuard/releases/download/v#{version}/modularguard-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "502f449bbc92bf29b218f768719153f019750a086fb3909caf1b2f204358e993"
+      sha256 "40f41a45819a7bfda8da3ebd6c191b44d76c12fe98090ecd9a3242b6fdbdc841"
       url "https://github.com/n2jsoft-public-org/ModularGuard/releases/download/v#{version}/modularguard-linux-x64.tar.gz"
     end
   end
